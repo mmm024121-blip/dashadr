@@ -430,7 +430,7 @@
 
     $("greeting").textContent = CONFIG.greeting;
     $("giftMessage").textContent = CONFIG.giftMessage;
-    document.title = `С днём рождения, ${CONFIG.name}! ♡`;
+    document.title = `С днём рождения`, ${CONFIG.name}! ♡`;
 
     const modal = $("giftModal");
     $("giftButton").addEventListener("click", () => modal.classList.add("open"));
